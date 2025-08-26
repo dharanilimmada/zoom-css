@@ -1,0 +1,41 @@
+.control-bar {
+  position: fixed;
+  bottom: 350px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 95%;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center;
+}
+
+.control-item {
+  color: #fff;
+  font-size: 14px;
+  text-transform: lowercase;
+  text-align: center;
+  cursor: pointer;
+
+  
+  flex: 0 0 90px;
+  align-self: center;
+}
+
+.icon-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.icon-group i {
+  font-size: 20px;
+}
+
+.small-arrow {
+  font-size: 14px;
+  margin-left: 2px;
+}
